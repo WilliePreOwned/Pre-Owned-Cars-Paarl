@@ -1,11 +1,13 @@
-Willie Buyer Radar 7.4 — 2026-12-09T06:22:49+00:00
-Checked 0 results across 1 feeds; matched 0; dashboard has 0 opportunities.
+Willie Buyer Radar 7.4 — 2026-12-09T11:54:47+00:00
+Checked 0 results across 3 feeds; matched 0; dashboard has 0 opportunities.
 
 REJECTION REASONS:
 
 DIRECT FEED FAILURES: 0 (HTTP 403/429 may indicate access restrictions; do not bypass)
 FEED RESULTS:
 Approved RSS 1: 0 items, 0 discussion links, 0 buyer-title candidates, 0 matches, ERROR HTTPError: HTTP Error 404: Not Found
+Approved RSS 2: 0 items, 0 discussion links, 0 buyer-title candidates, 0 matches, ERROR HTTPError: HTTP Error 429: Too Many Requests
+Approved RSS 3: 0 items, 0 discussion links, 0 buyer-title candidates, 0 matches, ERROR HTTPError: HTTP Error 429: Too Many Requests
 
 SOURCE QUALITY: Zero discussion links means search results were off-target; not evidence of zero buyers.
 

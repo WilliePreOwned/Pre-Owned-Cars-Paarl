@@ -1,9 +1,9 @@
 {
   "version": "7.4",
-  "last_scan_utc": "2026-12-09T06:22:49+00:00",
+  "last_scan_utc": "2026-12-09T11:54:47+00:00",
   "status": "completed",
   "stats": {
-    "sources_checked": 1,
+    "sources_checked": 3,
     "sources_accessible": 0,
     "items_checked": 0,
     "matches_this_scan": 0,
@@ -21,6 +21,22 @@
       "buyer_title_candidates": 0,
       "matches": 0,
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Approved RSS 2",
+      "items": 0,
+      "discussion_items": 0,
+      "buyer_title_candidates": 0,
+      "matches": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Approved RSS 3",
+      "items": 0,
+      "discussion_items": 0,
+      "buyer_title_candidates": 0,
+      "matches": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
   "rejection_samples": [],
